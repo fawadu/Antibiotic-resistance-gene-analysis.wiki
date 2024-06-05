@@ -1,8 +1,8 @@
 Welcome to the Antibiotic-resistance-gene-analysis wiki!
 
-# Anti-biotic resistance gene analysis
+# Antibiotic resistance gene analysis
 
-## Create environment and Install rgi Package
+## Create environment and Install rgi (resistance gene identifier) Package
 https://github.com/fawadu/Antibiotic-resistance-gene-analysis/wiki/Create-environment-and-install-rgi-package
 
 ## Download and load CARD database
