@@ -2,7 +2,7 @@
 ```
 rgi main --input_sequence my_genome.fna --output_file my_output
 ```
-`my_genome.fna` - file containing your genome.  
+`my_genome.fna` - file containing your sequence.  
 `my_output` - file where RGI will write the results.
 
 ### Command to cut a specific field from the result file
