@@ -5,4 +5,7 @@ Welcome to the Antibiotic-resistance-gene-analysis wiki!
 ## Create environment and Install rgi Package
 https://github.com/fawadu/Antibiotic-resistance-gene-analysis/wiki/Create-environment-and-install-rgi-package
 
-### Download and load CARD database
+## Download and load CARD database
+https://github.com/fawadu/Antibiotic-resistance-gene-analysis/wiki/Download-and-load-CARD-reference-database-for-rgi
+
+## Analyse your data
